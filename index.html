@@ -1,20 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FuelWise | Fuel Consumption Calculator</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-icon">⛽</span> FuelWise</a>
-<nav><a class="active" href="index.html">Home</a><a href="calculator.html">Calculator</a><a href="road-guide.html">Road Guide</a><a href="about.html">About</a></nav></header>
-<main>
-<section class="hero"><div class="hero-copy"><p class="eyebrow">DRIVE SMART. SPEND LESS.</p><h1>Know your fuel cost<br><span>before you drive.</span></h1><p>Estimate fuel consumption, trip expenses in Indian rupees, and compare highway and city driving.</p><div class="hero-actions"><a class="btn primary" href="calculator.html">Calculate trip cost →</a><a class="btn secondary" href="road-guide.html">Explore road types</a></div></div>
-<div class="hero-card"><div class="gauge">⛽</div><p class="muted">YOUR TRIP ESTIMATE</p><div class="hero-number">₹ <span id="demoCost">—</span></div><p class="muted">Enter your trip details in the calculator</p><div class="mini-stats"><div><strong>KM</strong><small>Distance</small></div><div><strong>₹</strong><small>Trip budget</small></div><div><strong>MPG</strong><small>Efficiency</small></div></div></div></section>
-<section class="section"><div class="section-heading"><p class="eyebrow">WHAT YOU CAN DO</p><h2>Everything for a smarter trip</h2><p>Simple tools to understand how distance, mileage and road conditions affect fuel cost.</p></div>
-<div class="feature-grid"><article class="feature"><div class="feature-icon">🧮</div><h3>Trip calculator</h3><p>Calculate estimated litres required and total fuel cost using your vehicle mileage and fuel price.</p><a href="calculator.html">Open calculator →</a></article>
-<article class="feature"><div class="feature-icon">🛣️</div><h3>Road comparison</h3><p>Compare city traffic, normal roads and highways with different estimated driving efficiencies.</p><a href="road-guide.html">View road guide →</a></article>
-<article class="feature"><div class="feature-icon">📊</div><h3>Cost breakdown</h3><p>See cost per kilometre, fuel required, and a clear summary of your trip estimate.</p><a href="calculator.html">View estimate →</a></article></div></section>
-<section class="callout"><div><p class="eyebrow">PLAN YOUR NEXT JOURNEY</p><h2>A few details. A clearer budget.</h2><p>Use your vehicle's actual mileage and today's fuel price for a more useful estimate.</p></div><a class="btn primary" href="calculator.html">Start calculating →</a></section>
-</main><footer><span>© 2026 FuelWise</span><span>Estimates are for planning only.</span></footer>
-<script src="main.js"></script></body></html>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-icon">⛽</span> FuelWise
+    </a>
+    <nav>
+      <a class="active" href="index.html">Home</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="road-guide.html">Road Guide</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">DRIVE SMART. SPEND LESS.</p>
+        <h1>Know your fuel cost<br><span>before you drive.</span></h1>
+        <p>Estimate fuel consumption, trip expenses in Indian rupees, and compare highway and city driving.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="calculator.html">Calculate trip cost →</a>
+          <a class="btn secondary" href="road-guide.html">Explore road types</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="gauge">⛽</div>
+        <p class="muted">YOUR TRIP ESTIMATE</p>
+        <div class="hero-number">₹ <span id="demoCost">—</span></div>
+        <p class="muted">Enter your trip details in the calculator</p>
+        <div class="mini-stats">
+          <div>
+            <strong>KM</strong>
+            <small>Distance</small>
+          </div>
+          <div>
+            <strong>₹</strong>
+            <small>Trip budget</small>
+          </div>
+          <div>
+            <strong>MPG</strong>
+            <small>Efficiency</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT YOU CAN DO</p>
+        <h2>Everything for a smarter trip</h2>
+        <p>Simple tools to understand how distance, mileage and road conditions affect fuel cost.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="feature-icon">🧮</div>
+          <h3>Trip calculator</h3>
+          <p>Calculate estimated litres required and total fuel cost using your vehicle mileage and fuel price.</p>
+          <a href="calculator.html">Open calculator →</a>
+        </article>
+
+        <article class="feature">
+          <div class="feature-icon">🛣️</div>
+          <h3>Road comparison</h3>
+          <p>Compare city traffic, normal roads and highways with different estimated driving efficiencies.</p>
+          <a href="road-guide.html">View road guide →</a>
+        </article>
+
+        <article class="feature">
+          <div class="feature-icon">📊</div>
+          <h3>Cost breakdown</h3>
+          <p>See cost per kilometre, fuel required, and a clear summary of your trip estimate.</p>
+          <a href="calculator.html">View estimate →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="callout">
+      <div>
+        <p class="eyebrow">PLAN YOUR NEXT JOURNEY</p>
+        <h2>A few details. A clearer budget.</h2>
+        <p>Use your vehicle's actual mileage and today's fuel price for a more useful estimate.</p>
+      </div>
+      <a class="btn primary" href="calculator.html">Start calculating →</a>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 FuelWise</span>
+    <span>Estimates are for planning only.</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
